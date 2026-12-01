@@ -1,0 +1,8 @@
+Loaded statsmodels macrodata: 203 quarters, 1959Q1 to 2009Q3, nulls=0
+Growth series: n=202, mean=0.776pp, std=0.880pp, min=-2.07pp (1980Q2), max=3.86pp (1978Q2)
+Design matrix: 198 usable rows (1960Q2..2009Q3), 8 features
+Walk-forward: expanding window, one-step-ahead, 100 training rows initially, 98 test quarters (1985Q2..2009Q3)
+naive: MAE=0.5286pp RMSE=0.6510pp bias=0.0026pp level MAPE=0.5287%
+seasonal_naive: MAE=0.5618pp RMSE=0.7155pp bias=0.0711pp level MAPE=0.5622%
+ridge: MAE=0.4680pp RMSE=0.6160pp bias=0.2485pp level MAPE=0.4693%
+hgb: MAE=0.5264pp RMSE=0.6755pp bias=0.1695pp level MAPE=0.5273%
